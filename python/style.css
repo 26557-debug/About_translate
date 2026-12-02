@@ -1,0 +1,322 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+/* Background and Text Colors */
+.stApp {
+    background-color: $bg_color !important;
+    color: $text_color !important;
+}
+
+/* Headers */
+h1, h2, h3, h4, h5, h6 {
+    color: $text_color !important;
+}
+
+/* Text Box */
+div[data-testid="stTextArea"] textarea {
+    background-color: $input_bg !important;
+    color: $text_color !important;
+    -webkit-text-fill-color: $text_color !important; 
+    border: 1px solid $border_color !important;
+}
+
+/* Select Box */
+div[data-testid="stSelectbox"] div[data-baseweb="select"] {
+    background-color: $input_bg !important;
+    color: $text_color !important;
+    border: 1px solid $border_color !important;
+}
+
+/* --------------------------- History Overlay ---------------------------------- */
+
+div[class*="st-key-bg_close_history"] {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 9998 !important;
+    background: rgba(0, 0, 0, 0.6) !important;
+}
+div[class*="st-key-bg_close_history"] button {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    opacity: 0 !important;
+    cursor: pointer !important;
+    border: none !important;
+}
+
+div[class*="st-key-history_panel"] {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 350px !important;
+    height: 100vh !important;
+    z-index: 9999 !important;
+    background-color: $bg_color !important;
+    padding: 20px !important;
+    overflow-y: auto !important;
+    border-right: 1px solid $border_color !important;
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.5) !important;
+}
+
+div[class*="st-key-history_panel"] button {
+    background-color: $input_bg !important;
+    color: $text_color !important;
+    border: 1px solid $border_color !important;
+}
+div[class*="st-key-history_panel"] button:hover {
+    background-color: $btn_bg !important;
+}
+
+.st-key-close_history_btn button {
+    background-color: transparent !important;
+    color: $btn_text !important;
+    border: none !important;
+    font-size: 24px !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin-top: 5px !important;
+}
+.st-key-close_history_btn button p {
+    font-family: 'Font Awesome 6 Free' !important;
+    font-weight: 900 !important;
+}
+
+/* --------------------------- Settings Overlay ---------------------------------- */
+
+div[class*="st-key-bg_close_settings"] {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 9998 !important;
+    background: rgba(0, 0, 0, 0.6) !important;
+}
+div[class*="st-key-bg_close_settings"] button {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    opacity: 0 !important;
+    cursor: pointer !important;
+    border: none !important;
+}
+
+div[class*="st-key-settings_panel"] {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: 450px !important;
+    min-height: 300px !important;
+    z-index: 9999 !important;
+    background-color: $bg_color !important;
+    padding: 30px !important;
+    border-radius: 12px !important;
+    border: 1px solid $border_color !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+div[class*="st-key-settings_panel"] button {
+    background-color: $input_bg !important;
+    color: $text_color !important;
+    border: 1px solid $border_color !important;
+}
+div[class*="st-key-settings_panel"] button:hover {
+    background-color: $btn_bg !important;
+}
+
+/* --------------------------- Icon Buttons ---------------------------------- */
+
+.st-key-history_btn button,
+.st-key-theme_toggle button,
+.st-key-user_btn button,
+.st-key-clear_input button {
+    background-color: transparent !important;
+    color: $btn_text !important;
+    border: none !important;
+    font-size: 24px !important;
+    box-shadow: none !important;
+    padding: 4px 10px !important;
+    min-height: unset !important;
+}
+
+.st-key-history_btn button:hover,
+.st-key-theme_toggle button:hover,
+.st-key-clear_input button:hover {
+    background-color: rgba(128, 128, 128, 0.15) !important;
+    border-radius: 8px !important;
+}
+
+.st-key-user_btn button:hover {
+    background-color: rgba(128, 128, 128, 0.15) !important;
+}
+
+.st-key-history_btn button p,
+.st-key-theme_toggle button p,
+.st-key-user_btn button p,
+.st-key-clear_input button p,
+.swap-icon {
+    font-family: 'Font Awesome 6 Free' !important;
+    font-weight: 900 !important;
+    font-size: 22px !important;
+    line-height: 1 !important;
+}
+
+/* --------------------------- User Button ---------------------------------- */
+
+.user-circle button {
+    border: 2px solid $border_color !important;
+    border-radius: 50% !important;
+    padding: 0 !important;
+    min-height: 44px !important;
+    width: 44px !important;
+    height: 44px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* --------------------------- Settings Button (Spinning & Larger) ---------------------------------- */
+
+.st-key-settings_btn {
+    position: fixed !important;
+    bottom: 25px !important;
+    right: 25px !important;
+    z-index: 99999 !important;
+}
+
+.st-key-settings_btn button {
+    background-color: transparent !important;
+    color: $btn_text !important;
+    border: none !important;
+    font-size: 45px !important; 
+    box-shadow: none !important;
+    padding: 10px !important;
+    transition: transform 0.4s ease-in-out !important; 
+    transform: rotate(0deg) !important; 
+}
+
+.st-key-settings_btn button p {
+    font-family: 'Font Awesome 6 Free' !important;
+    font-weight: 900 !important;
+    font-size: 45px !important; 
+}
+
+body:has(div[class*="st-key-settings_panel"]) .st-key-settings_btn button {
+    transform: rotate(90deg) !important; 
+}
+
+/* --------------------------- Record Button Center ---------------------------------- */
+
+div[data-testid="stCustomComponentV1"] {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+    background-color: transparent !important; 
+}
+
+div[data-testid="stCustomComponentV1"] iframe {
+    margin: 0 auto !important;
+    display: block !important;
+    background-color: $bg_color !important;
+    color-scheme: $color_scheme !important; 
+    border: none !important;
+}
+
+iframe[title="audio_recorder_streamlit.audio_recorder"] {
+    background-color: transparent !important;
+    color-scheme: normal !important;
+}
+
+/* --------------------------- Swap Arrow ---------------------------------- */
+
+.swap-icon {
+    text-align: center;
+    font-size: 28px !important;
+    color: $text_color;
+    padding-top: 80px;
+}
+
+/* --------------------------- Delete Button "X" ---------------------------------- */
+
+.st-key-left_col {
+    position: relative !important;
+}
+
+.st-key-clear_input {
+    position: absolute !important;
+    top: 62px !important;
+    right: 8px !important;
+    z-index: 1000 !important;
+}
+
+/* --------------------------- Auth Overlay ---------------------------------- */
+
+div[class*="st-key-bg_close_auth"] {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 9998 !important;
+    background: rgba(0, 0, 0, 0.6) !important;
+}
+
+div[class*="st-key-bg_close_auth"] button {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    opacity: 0 !important;
+    cursor: pointer !important;
+    border: none !important;
+}
+
+div[class*="st-key-auth_panel"] {
+    position: fixed !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: 400px !important;
+    min-height: 300px !important;
+    z-index: 9999 !important;
+    background-color: $bg_color !important;
+    padding: 30px !important;
+    border-radius: 12px !important;
+    border: 1px solid $border_color !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+}
+
+div[class*="st-key-auth_panel"] button {
+    background-color: $input_bg !important;
+    color: $text_color !important;
+    border: 1px solid $border_color !important;
+}
+
+div[class*="st-key-auth_panel"] button:hover {
+    background-color: $btn_bg !important;
+}
+
+.st-key-close_auth_btn button {
+    background-color: transparent !important;
+    color: $btn_text !important;
+    border: none !important;
+    font-size: 24px !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin-top: 5px !important;
+}
+
+.st-key-close_auth_btn button p {
+    font-family: 'Font Awesome 6 Free' !important;
+    font-weight: 900 !important;
+}
